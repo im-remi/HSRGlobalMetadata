@@ -10,7 +10,7 @@ This tool generates:
 - `stringliterals.json` - string literals and their addresses inside the binary.
 - Dummy DLL assemblies - stub assemblies generated from the extracted metadata. They can be imported into tools such as dnSpy or ILSpy.
 
-The tool has been tested to work with the `OSPRODWin4.6.0` and `OSPRODWin4.5.0` version of the game.
+The tool has been tested to work with game versions `OSPRODWin4.5.0` through `OSPRODWin4.8.0`.
 
 ## Important
 This tool is a proof-of-concept. Some features may be missing, it may be unstable, or break with game updates. Older versions are not supported, and newer versions can break the tool.
